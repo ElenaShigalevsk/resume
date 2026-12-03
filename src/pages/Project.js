@@ -17,6 +17,9 @@ const Project = () => {
 							{project.skills}
 						</div>
 					</div>
+					{project.description && (
+						<p className="project-details__text">{project.description}</p>
+					)}
 					<img
 						src={project.imgBig}
 						alt={project.title}

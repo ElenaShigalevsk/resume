@@ -194,6 +194,13 @@ body {
 	border-radius: 10px;
 }
 
+.project-details__text {
+	margin-bottom: 30px;
+	font-size: 18px;
+	line-height: 1.6;
+	color: var(--text-color);
+}
+
 .project-details__desc {
 	margin-bottom: 30px;
 
