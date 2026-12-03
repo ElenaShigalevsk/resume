@@ -343,5 +343,203 @@
 "h": 895
 },
 "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAoAA4BaJYgCdAEPhUIF4ZgAAP7veATLzidHgIAI77C+t4JL2QeIfCSgX9c8xPlXIKrHrdmmlqZwQAA="
+},
+"corporatestays": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAoAA4BaJZQCdAEPDH4lIooAAP55PyEVdVS5LEJGeYMjPmNzBlSm21/r/5D5FQP/ti5WzZKHRUpd70JJKBvQ6AFfHlxGBKOcSdIMqrg7AfXRoAA=",
+"full": {
+"w": 1440,
+"h": 6408
+}
+},
+"founder2founder": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAoAA4BaJZwAAudbLrHgAAD+9R5SMIJFqjSb/MCw+9wunAdHShOg17++2pUqa8/+fzO8RSc3YZO3FTjZ72qW0xLGXNmTt3DnmwAA",
+"full": {
+"w": 1440,
+"h": 5018
+}
+},
+"kidswithcancerraffle": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAoAA4BaJQBOj+ADCTM6ysAA/uAJpCP59imrBrXX8KuMk//Ly4Z6E+86Fiq70ilXEZOuyPTCqICMNS18wcdGI38PGg/BQ1Anu0C4gAA=",
+"full": {
+"w": 1440,
+"h": 7947
+}
+},
+"sesva-lottery": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAQCdASoQAAoAA4BaJZQAAudhCIdMgAD71BRmT5rgsaOPnLB1NFj77hzU0P3R4JolbmqCR09QgakqYefOVR60iw7iG09KFQ/zf2tKrsiAhQm3GxdAY+YSJC2FQAAA",
+"full": {
+"w": 1440,
+"h": 3208
+}
+},
+"retail-properties": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoQAAoAA4BaJQBOgCFWchd2QAD+0Gic9WYUwWGh0kZ0UR6zA/co6VKlAb8k4guW4p/xOeAC/9Cf2X1S4Xe3T7LZ7TddOgkdRtb9Id1wTCAAAA==",
+"full": {
+"w": 1440,
+"h": 5866
+}
+},
+"academysmart": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAoAA4BaJaQAAudNpp4YAP72Eo3kmORMvsPQlhVj0DJKHhxNlzGKAAA=",
+"full": {
+"w": 1440,
+"h": 9000
+}
+},
+"4mile": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAoAA4BaJbACdADdiJvwc3AA/ulDLbefq3xkxOZwa7Lsj88+76YqyzBeO/0m+BlsJiEHZRpD0TKYSievj9RD57koBTXcEmtP+CLDbzGspuOBr+CRgAAA",
+"full": {
+"w": 1440,
+"h": 9000
+}
+},
+"4tomorrow": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAoAA4BaJZACdAEPQgKkOgAA/iaS51qHQvkRAhy+MoBaisXV6foiANEXdMXCxlPOrBWrAAA=",
+"full": {
+"w": 1440,
+"h": 3678
+}
+},
+"onepage": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAoAA4BaJZQAAu063H3Pzm8AAP7xhrIT+EnhOh7Gujp2yDdc5fEinGWfFgGfGTcWd9btKG9SmofCJpC8qQ2yWHSi3MdX4QbpxbDGlv4GmdQuwfnwADiAAAA=",
+"full": {
+"w": 1440,
+"h": 8035
+}
+},
+"forma-site": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAoAA4BaJYwCsAEO9a0EauAA/ugASagvXK16AAg4NTwzNTkq9PCsVmHoXdK4g+if2ptgLzIm1jeQQR+jAAAA",
+"full": {
+"w": 1440,
+"h": 9000
+}
+},
+"frame-renovation-site": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAoAA4BaJYwC7AEKbWKBagAA/vJx8O+/GnE+YaxgJl3Le3qWBd/Gg9Ft4z0aW+fb7oisnFOfiQnxHunOFUiOuChl5NBMIy1fD4XDyQAAAA==",
+"full": {
+"w": 1440,
+"h": 9000
+}
+},
+"lumiere": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAoAA4BaJYgCdAC9x/z99JAAAP7zzmg/K15kkvRSvtCi1tSISDDZMT7nY+N8ayaMwQm6sP7v6a6S4rYxsKryatM2AAAA",
+"full": {
+"w": 1440,
+"h": 9000
+}
+},
+"nexvolt-x25-site": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAoAA4BaJYwAAurfYsw4AYAA/vGok1xJxDOBfrhVI4UhVoM3OrpRJbERnGEh0Mn8FxKgX1iS1qv//foBzOH8DmhbT4kAAAA=",
+"full": {
+"w": 1440,
+"h": 9000
+}
+},
+"nova-gate-site": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAQCdASoQAAoAA4BaJZwAAvqxhAAA/uf+4VR4UiGZL2HQU7h4PVc3aCvNWyHNGlF9BXv9JPTGy0rLkJWp24HCE+AAAA==",
+"full": {
+"w": 1440,
+"h": 9000
+}
+},
+"pawwell-landing": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAoAA4BaJZgAAujfx/Fm0AAAzjfH6TV8epL7iq+ZVy3YJ1ILT2wMnNojQUT0/7eyx5cchaU/vFiwWSrCQY68agf+CYnjogAAAA==",
+"full": {
+"w": 1440,
+"h": 7746
+}
+},
+"shift-landing": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAoAA4BaJZQAAuf25o7wAAD+8Ew51lf1/Gjta11XZhuhG2aAr/DcN7S+EqmBmD43Q7MceSN2pWtDz0k+0gAA",
+"full": {
+"w": 1440,
+"h": 9000
+}
+},
+"solvolt-home": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAoAA4BaJQBOgCHpf6pKPJoAAP7n/uFUdGCpVN+r6K86PUQqNouLH1QoGq5VBVjveg6DznwafnW6P/rptHypjHijHwCEgaAAAA==",
+"full": {
+"w": 1440,
+"h": 9000
+}
+},
+"volt-detail-site": {
+"cover": {
+"w": 1600,
+"h": 1000
+},
+"blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAoAA4BaJQBdgB6tar2uKAAA/vWduY9YVg4ENNcKPIgnjL7cq0EjwqYUgWaa7oXucWQS9oNyhnoeo1ld0AAA",
+"full": {
+"w": 1440,
+"h": 9000
+}
 }
 }
