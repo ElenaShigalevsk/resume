@@ -6,8 +6,9 @@ export type Category = "WordPress" | "Webflow" | "Frontend";
  * live     — the link still shows my version of the site.
  * archived — the site was later rebuilt by someone else, parked or taken offline;
  *            the screenshot is the only record of my version, so no link is shown.
+ * private  — my build that is not public yet (staging or a demo); no link is shown.
  */
-export type Status = "live" | "archived";
+export type Status = "live" | "archived" | "private";
 
 type Media = {
   cover: { w: number; h: number };
@@ -451,7 +452,7 @@ const raw: Raw[] = [
     stack: ["WordPress", "ACF", "Gravity Forms", "BPOINT", "PHP", "JS"],
     description:
       "New custom theme built from Figma: home page with countdown and ticket widget, step-by-step ticket purchase with an optional donation, donations, lottery results and content pages. Existing forms and payments kept, all texts editable in ACF, brand colours adjusted for WCAG AA contrast.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "sesva-lottery",
@@ -461,7 +462,7 @@ const raw: Raw[] = [
     stack: ["WordPress", "WooCommerce", "Custom plugin", "ACF", "Gravity Forms", "PHP", "JS"],
     description:
       "Plugin that runs the lottery cycle: draws switch between public and hidden on schedule, closed-lottery pages, redirects, cache purging and draw numbers in orders, covered by 58 tests. A new theme from Figma without Elementor: ticket package picker, custom checkout, members club, winners table with search. Page load on staging went from 22 s to 2.4 s.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "retail-properties",
@@ -504,7 +505,7 @@ const raw: Raw[] = [
     stack: ["WordPress", "ACF", "Gravity Forms", "PHP", "JS"],
     description:
       "Custom WordPress theme for a carbon management platform for small and medium businesses: home, solutions, partnerships, insights, about and contact pages, content in ACF fields and Gravity Forms.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "onepage",
@@ -514,7 +515,7 @@ const raw: Raw[] = [
     stack: ["HTML", "CSS", "JS", "PHP"],
     description:
       "Studio website with a portfolio of nine landing pages, services, process, prices, FAQ and an order form that sends requests to Telegram. No frameworks, fast and fully responsive.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "forma-site",
@@ -524,7 +525,7 @@ const raw: Raw[] = [
     stack: ["HTML", "CSS", "JS"],
     description:
       "14-section landing page without a build step: sketch-to-photo hero animation, before/after slider, sticky portfolio stories, a 4-step kitchen configurator, material hotspots and a custom cursor.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "frame-renovation-site",
@@ -534,7 +535,7 @@ const raw: Raw[] = [
     stack: ["HTML", "CSS", "JS"],
     description:
       "Landing page for a turnkey renovation company: before/after hero, renovation process, projects, cost, quality control, guarantees and a request form.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "lumiere",
@@ -544,7 +545,7 @@ const raw: Raw[] = [
     stack: ["HTML", "CSS", "JS"],
     description:
       "Editorial-style product landing page: benefits, results, ingredients, reviews, FAQ and an order form.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "nexvolt-x25-site",
@@ -554,7 +555,7 @@ const raw: Raw[] = [
     stack: ["HTML", "CSS", "JS"],
     description:
       "18-section landing page with a CSS product mockup, features, safety, specifications, reviews, a mobile buy bar and a custom cursor. No dependencies.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "nova-gate-site",
@@ -564,7 +565,7 @@ const raw: Raw[] = [
     stack: ["HTML", "CSS", "JS"],
     description:
       "Landing page for sectional garage doors: advantages, automation, design options, completed works, warranty and a measurement request form.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "pawwell-landing",
@@ -574,7 +575,7 @@ const raw: Raw[] = [
     stack: ["HTML", "CSS", "JS"],
     description:
       "Landing page for a joint supplement for dogs: benefits, results, ingredients, reviews, FAQ and an order form with a discount price.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "shift-landing",
@@ -584,7 +585,7 @@ const raw: Raw[] = [
     stack: ["HTML", "CSS", "JS"],
     description:
       "Landing page for an 8-week UX/UI design course: about the course, program, portfolio projects, mentor, reviews and sign-up.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "solvolt-home",
@@ -594,7 +595,7 @@ const raw: Raw[] = [
     stack: ["HTML", "CSS", "JS"],
     description:
       "Landing page for a 5 kW home solar system: how it works, equipment, backup power, completed projects, warranty and a calculation request.",
-    status: "archived",
+    status: "private",
   },
   {
     slug: "volt-detail-site",
@@ -604,7 +605,7 @@ const raw: Raw[] = [
     stack: ["HTML", "CSS", "JS"],
     description:
       "13-section landing page in a dark style: services, works, prices, the studio, reviews and booking.",
-    status: "archived",
+    status: "private",
   },
 ];
 
