@@ -34,6 +34,193 @@ type Raw = Omit<Project, "media">;
 
 const raw: Raw[] = [
   {
+    slug: "corporatestays",
+    client: "Corporate Stays",
+    title: "Headless storefront for furnished corporate housing",
+    category: "Frontend",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Headless WordPress", "REST API", "Docker"],
+    description:
+      "Next.js storefront for a Canadian corporate-housing company, running on their booking engine and a headless WordPress CMS. Design tokens, a component library, mega menus and an accessible mobile menu; pages are built from CMS blocks, while search, apartments, checkout and quotes come from the booking API.",
+    url: "https://corporatestays.com",
+    status: "live",
+    featured: true,
+  },
+  {
+    slug: "founder2founder",
+    client: "Founder 2 Founder",
+    title: "AI search for an advisory website",
+    category: "WordPress",
+    stack: ["WordPress plugin", "PHP", "JS", "Google Vertex AI Search", "Showit"],
+    description:
+      "Custom WordPress plugin that adds AI search with generated answers to a Showit site with a WordPress blog. Posts, pages, book chapters, PDFs and Showit pages are synced to a Google search index automatically, the widget opens from the existing search field, and password-protected materials stay out of the index.",
+    url: "https://founder2founder.com",
+    status: "live",
+    featured: true,
+  },
+  {
+    slug: "kidswithcancerraffle",
+    client: "Kids with Cancer Foundation",
+    title: "Charity lottery website redesign",
+    category: "WordPress",
+    stack: ["WordPress", "ACF", "Gravity Forms", "BPOINT", "PHP", "JS"],
+    description:
+      "New custom theme built from Figma: home page with countdown and ticket widget, step-by-step ticket purchase with an optional donation, donations, lottery results and content pages. Existing forms and payments kept, all texts editable in ACF, brand colours adjusted for WCAG AA contrast.",
+    status: "private",
+  },
+  {
+    slug: "sesva-lottery",
+    client: "National SES Volunteers Association",
+    title: "Charity lottery platform with an automatic draw cycle",
+    category: "WordPress",
+    stack: ["WordPress", "WooCommerce", "Custom plugin", "ACF", "Gravity Forms", "PHP", "JS"],
+    description:
+      "Plugin that runs the lottery cycle: draws switch between public and hidden on schedule, closed-lottery pages, redirects, cache purging and draw numbers in orders, covered by 58 tests. A new theme from Figma without Elementor: ticket package picker, custom checkout, members club, winners table with search. Page load on staging went from 22 s to 2.4 s.",
+    status: "private",
+  },
+  {
+    slug: "retail-properties",
+    client: "Retail.Properties",
+    title: "Member directory for a retail listings marketplace",
+    category: "WordPress",
+    stack: ["WordPress", "Listivo", "PHP", "JS", "reCAPTCHA"],
+    description:
+      "Extended a marketplace for retail tenants and landlords: new profile fields with an agents-only licence block and a hidden phone option, a redesigned public profile with a reCAPTCHA-protected message pop-up, company logos in search results and a searchable Member Directory.",
+    url: "https://retail.properties",
+    status: "live",
+  },
+  {
+    slug: "academysmart",
+    client: "Academy Smart",
+    title: "Website of an LMS development company",
+    category: "WordPress",
+    stack: ["WordPress", "ACF", "Custom Post Types", "SCSS", "JS", "Gulp"],
+    description:
+      "Custom WordPress theme with dozens of reusable ACF sections (sliders, flip cards, pricing, cost tables, case study layouts), Custom Post Types for case studies, vacancies, insights, webinars and white papers, LMS service pages and an LMS cost calculator.",
+    url: "https://academysmart.com",
+    status: "live",
+  },
+  {
+    slug: "4mile",
+    client: "4Mile",
+    title: "Website for a contact centre & CX outsourcing company",
+    category: "WordPress",
+    stack: ["WordPress", "ACF PRO", "Swiper", "Gravity Forms", "PHP", "JS"],
+    description:
+      "Classic WordPress theme with ACF-driven sections, templates for solutions, locations, careers and news. Built-in performance work (per-page assets, LCP preload, WebP), SEO with JSON-LD, form spam protection and a launch checklist in the dashboard.",
+    url: "https://4mile.com.au",
+    status: "live",
+  },
+  {
+    slug: "4tomorrow",
+    client: "4tomorrow",
+    title: "Website for a carbon accounting platform",
+    category: "WordPress",
+    stack: ["WordPress", "ACF", "Gravity Forms", "PHP", "JS"],
+    description:
+      "Custom WordPress theme for a carbon management platform for small and medium businesses: home, solutions, partnerships, insights, about and contact pages, content in ACF fields and Gravity Forms.",
+    status: "private",
+  },
+  {
+    slug: "onepage",
+    client: "ONEPAGE",
+    title: "Website for a landing page studio",
+    category: "Frontend",
+    stack: ["HTML", "CSS", "JS", "PHP"],
+    description:
+      "Studio website with a portfolio of nine landing pages, services, process, prices, FAQ and an order form that sends requests to Telegram. No frameworks, fast and fully responsive.",
+    status: "private",
+  },
+  {
+    slug: "forma-site",
+    client: "FORMA",
+    title: "Landing page for custom furniture",
+    category: "Frontend",
+    stack: ["HTML", "CSS", "JS"],
+    description:
+      "14-section landing page without a build step: sketch-to-photo hero animation, before/after slider, sticky portfolio stories, a 4-step kitchen configurator, material hotspots and a custom cursor.",
+    status: "private",
+  },
+  {
+    slug: "frame-renovation-site",
+    client: "FRAME RENOVATION",
+    title: "Landing page for apartment renovation",
+    category: "Frontend",
+    stack: ["HTML", "CSS", "JS"],
+    description:
+      "Landing page for a turnkey renovation company: before/after hero, renovation process, projects, cost, quality control, guarantees and a request form.",
+    status: "private",
+  },
+  {
+    slug: "lumiere",
+    client: "LUMIÈRE",
+    title: "Product landing page for a skincare serum",
+    category: "Frontend",
+    stack: ["HTML", "CSS", "JS"],
+    description:
+      "Editorial-style product landing page: benefits, results, ingredients, reviews, FAQ and an order form.",
+    status: "private",
+  },
+  {
+    slug: "nexvolt-x25-site",
+    client: "NEXVOLT",
+    title: "Product landing page for a portable power station",
+    category: "Frontend",
+    stack: ["HTML", "CSS", "JS"],
+    description:
+      "18-section landing page with a CSS product mockup, features, safety, specifications, reviews, a mobile buy bar and a custom cursor. No dependencies.",
+    status: "private",
+  },
+  {
+    slug: "nova-gate-site",
+    client: "NOVA GATE",
+    title: "Landing page for automatic garage doors",
+    category: "Frontend",
+    stack: ["HTML", "CSS", "JS"],
+    description:
+      "Landing page for sectional garage doors: advantages, automation, design options, completed works, warranty and a measurement request form.",
+    status: "private",
+  },
+  {
+    slug: "pawwell-landing",
+    client: "PawWell",
+    title: "Product landing page for a pet supplement",
+    category: "Frontend",
+    stack: ["HTML", "CSS", "JS"],
+    description:
+      "Landing page for a joint supplement for dogs: benefits, results, ingredients, reviews, FAQ and an order form with a discount price.",
+    status: "private",
+  },
+  {
+    slug: "shift-landing",
+    client: "SHIFT",
+    title: "Landing page for an online UX/UI course",
+    category: "Frontend",
+    stack: ["HTML", "CSS", "JS"],
+    description:
+      "Landing page for an 8-week UX/UI design course: about the course, program, portfolio projects, mentor, reviews and sign-up.",
+    status: "private",
+  },
+  {
+    slug: "solvolt-home",
+    client: "SOLVOLT HOME",
+    title: "Landing page for a home solar power station",
+    category: "Frontend",
+    stack: ["HTML", "CSS", "JS"],
+    description:
+      "Landing page for a 5 kW home solar system: how it works, equipment, backup power, completed projects, warranty and a calculation request.",
+    status: "private",
+  },
+  {
+    slug: "volt-detail-site",
+    client: "VOLT DETAIL",
+    title: "Landing page for a car detailing studio",
+    category: "Frontend",
+    stack: ["HTML", "CSS", "JS"],
+    description:
+      "13-section landing page in a dark style: services, works, prices, the studio, reviews and booking.",
+    status: "private",
+  },
+  {
     slug: "dguv",
     client: "DGUV · Arbeit & Gesundheit",
     title: "Portal for the German Statutory Accident Insurance",
@@ -419,193 +606,6 @@ const raw: Raw[] = [
       "Admin interface for a compliance app: a task table with filters, statuses and assignees, sidebar navigation and bulk actions, built with Tailwind CSS.",
     url: "https://dashboard.dialen.com.ua",
     status: "archived",
-  },
-  {
-    slug: "corporatestays",
-    client: "Corporate Stays",
-    title: "Headless storefront for furnished corporate housing",
-    category: "Frontend",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Headless WordPress", "REST API", "Docker"],
-    description:
-      "Next.js storefront for a Canadian corporate-housing company, running on their booking engine and a headless WordPress CMS. Design tokens, a component library, mega menus and an accessible mobile menu; pages are built from CMS blocks, while search, apartments, checkout and quotes come from the booking API.",
-    url: "https://corporatestays.com",
-    status: "live",
-    featured: true,
-  },
-  {
-    slug: "founder2founder",
-    client: "Founder 2 Founder",
-    title: "AI search for an advisory website",
-    category: "WordPress",
-    stack: ["WordPress plugin", "PHP", "JS", "Google Vertex AI Search", "Showit"],
-    description:
-      "Custom WordPress plugin that adds AI search with generated answers to a Showit site with a WordPress blog. Posts, pages, book chapters, PDFs and Showit pages are synced to a Google search index automatically, the widget opens from the existing search field, and password-protected materials stay out of the index.",
-    url: "https://founder2founder.com",
-    status: "live",
-    featured: true,
-  },
-  {
-    slug: "kidswithcancerraffle",
-    client: "Kids with Cancer Foundation",
-    title: "Charity lottery website redesign",
-    category: "WordPress",
-    stack: ["WordPress", "ACF", "Gravity Forms", "BPOINT", "PHP", "JS"],
-    description:
-      "New custom theme built from Figma: home page with countdown and ticket widget, step-by-step ticket purchase with an optional donation, donations, lottery results and content pages. Existing forms and payments kept, all texts editable in ACF, brand colours adjusted for WCAG AA contrast.",
-    status: "private",
-  },
-  {
-    slug: "sesva-lottery",
-    client: "National SES Volunteers Association",
-    title: "Charity lottery platform with an automatic draw cycle",
-    category: "WordPress",
-    stack: ["WordPress", "WooCommerce", "Custom plugin", "ACF", "Gravity Forms", "PHP", "JS"],
-    description:
-      "Plugin that runs the lottery cycle: draws switch between public and hidden on schedule, closed-lottery pages, redirects, cache purging and draw numbers in orders, covered by 58 tests. A new theme from Figma without Elementor: ticket package picker, custom checkout, members club, winners table with search. Page load on staging went from 22 s to 2.4 s.",
-    status: "private",
-  },
-  {
-    slug: "retail-properties",
-    client: "Retail.Properties",
-    title: "Member directory for a retail listings marketplace",
-    category: "WordPress",
-    stack: ["WordPress", "Listivo", "PHP", "JS", "reCAPTCHA"],
-    description:
-      "Extended a marketplace for retail tenants and landlords: new profile fields with an agents-only licence block and a hidden phone option, a redesigned public profile with a reCAPTCHA-protected message pop-up, company logos in search results and a searchable Member Directory.",
-    url: "https://retail.properties",
-    status: "live",
-  },
-  {
-    slug: "academysmart",
-    client: "Academy Smart",
-    title: "Website of an LMS development company",
-    category: "WordPress",
-    stack: ["WordPress", "ACF", "Custom Post Types", "SCSS", "JS", "Gulp"],
-    description:
-      "Custom WordPress theme with dozens of reusable ACF sections (sliders, flip cards, pricing, cost tables, case study layouts), Custom Post Types for case studies, vacancies, insights, webinars and white papers, LMS service pages and an LMS cost calculator.",
-    url: "https://academysmart.com",
-    status: "live",
-  },
-  {
-    slug: "4mile",
-    client: "4Mile",
-    title: "Website for a contact centre & CX outsourcing company",
-    category: "WordPress",
-    stack: ["WordPress", "ACF PRO", "Swiper", "Gravity Forms", "PHP", "JS"],
-    description:
-      "Classic WordPress theme with ACF-driven sections, templates for solutions, locations, careers and news. Built-in performance work (per-page assets, LCP preload, WebP), SEO with JSON-LD, form spam protection and a launch checklist in the dashboard.",
-    url: "https://4mile.com.au",
-    status: "live",
-  },
-  {
-    slug: "4tomorrow",
-    client: "4tomorrow",
-    title: "Website for a carbon accounting platform",
-    category: "WordPress",
-    stack: ["WordPress", "ACF", "Gravity Forms", "PHP", "JS"],
-    description:
-      "Custom WordPress theme for a carbon management platform for small and medium businesses: home, solutions, partnerships, insights, about and contact pages, content in ACF fields and Gravity Forms.",
-    status: "private",
-  },
-  {
-    slug: "onepage",
-    client: "ONEPAGE",
-    title: "Website for a landing page studio",
-    category: "Frontend",
-    stack: ["HTML", "CSS", "JS", "PHP"],
-    description:
-      "Studio website with a portfolio of nine landing pages, services, process, prices, FAQ and an order form that sends requests to Telegram. No frameworks, fast and fully responsive.",
-    status: "private",
-  },
-  {
-    slug: "forma-site",
-    client: "FORMA",
-    title: "Landing page for custom furniture",
-    category: "Frontend",
-    stack: ["HTML", "CSS", "JS"],
-    description:
-      "14-section landing page without a build step: sketch-to-photo hero animation, before/after slider, sticky portfolio stories, a 4-step kitchen configurator, material hotspots and a custom cursor.",
-    status: "private",
-  },
-  {
-    slug: "frame-renovation-site",
-    client: "FRAME RENOVATION",
-    title: "Landing page for apartment renovation",
-    category: "Frontend",
-    stack: ["HTML", "CSS", "JS"],
-    description:
-      "Landing page for a turnkey renovation company: before/after hero, renovation process, projects, cost, quality control, guarantees and a request form.",
-    status: "private",
-  },
-  {
-    slug: "lumiere",
-    client: "LUMIÈRE",
-    title: "Product landing page for a skincare serum",
-    category: "Frontend",
-    stack: ["HTML", "CSS", "JS"],
-    description:
-      "Editorial-style product landing page: benefits, results, ingredients, reviews, FAQ and an order form.",
-    status: "private",
-  },
-  {
-    slug: "nexvolt-x25-site",
-    client: "NEXVOLT",
-    title: "Product landing page for a portable power station",
-    category: "Frontend",
-    stack: ["HTML", "CSS", "JS"],
-    description:
-      "18-section landing page with a CSS product mockup, features, safety, specifications, reviews, a mobile buy bar and a custom cursor. No dependencies.",
-    status: "private",
-  },
-  {
-    slug: "nova-gate-site",
-    client: "NOVA GATE",
-    title: "Landing page for automatic garage doors",
-    category: "Frontend",
-    stack: ["HTML", "CSS", "JS"],
-    description:
-      "Landing page for sectional garage doors: advantages, automation, design options, completed works, warranty and a measurement request form.",
-    status: "private",
-  },
-  {
-    slug: "pawwell-landing",
-    client: "PawWell",
-    title: "Product landing page for a pet supplement",
-    category: "Frontend",
-    stack: ["HTML", "CSS", "JS"],
-    description:
-      "Landing page for a joint supplement for dogs: benefits, results, ingredients, reviews, FAQ and an order form with a discount price.",
-    status: "private",
-  },
-  {
-    slug: "shift-landing",
-    client: "SHIFT",
-    title: "Landing page for an online UX/UI course",
-    category: "Frontend",
-    stack: ["HTML", "CSS", "JS"],
-    description:
-      "Landing page for an 8-week UX/UI design course: about the course, program, portfolio projects, mentor, reviews and sign-up.",
-    status: "private",
-  },
-  {
-    slug: "solvolt-home",
-    client: "SOLVOLT HOME",
-    title: "Landing page for a home solar power station",
-    category: "Frontend",
-    stack: ["HTML", "CSS", "JS"],
-    description:
-      "Landing page for a 5 kW home solar system: how it works, equipment, backup power, completed projects, warranty and a calculation request.",
-    status: "private",
-  },
-  {
-    slug: "volt-detail-site",
-    client: "VOLT DETAIL",
-    title: "Landing page for a car detailing studio",
-    category: "Frontend",
-    stack: ["HTML", "CSS", "JS"],
-    description:
-      "13-section landing page in a dark style: services, works, prices, the studio, reviews and booking.",
-    status: "private",
   },
 ];
 
