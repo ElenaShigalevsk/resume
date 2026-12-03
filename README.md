@@ -32,7 +32,7 @@ Or from the CLI: `npx vercel` (preview) and `npx vercel --prod`.
 
 ## Technical notes
 
-- **Static by default**: home and all 35 project pages are prerendered at build time (`generateStaticParams`) → served from Vercel's CDN.
+- **Static by default**: home and all 53 project pages are prerendered at build time (`generateStaticParams`) → served from Vercel's CDN.
 - **Images**: source PNGs (113 MB) were pre-compressed to WebP (9 MB); `next/image` then serves AVIF/WebP at responsive widths with blur placeholders.
 - **Animation**: all GSAP code runs inside `useGSAP` (auto-cleanup) and `gsap.matchMedia`, so `prefers-reduced-motion` users get a static, fully readable site with native scrolling. Heavy effects (pinned horizontal scroll, custom cursor, magnetic buttons) are desktop/fine-pointer only.
 - **Smooth scroll**: Lenis is driven by `gsap.ticker` so it shares one RAF loop with ScrollTrigger.

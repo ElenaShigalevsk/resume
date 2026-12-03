@@ -80,7 +80,7 @@ async function ProjectContent({ params }: { params: PageProps<"/work/[slug]">["p
                 {hostOf(p.url)} ↗
               </a>
             ) : (
-              <p className="text-sm leading-relaxed text-muted">Archived — the site has since been redesigned or taken offline. The screenshot shows my version.</p>
+              <p className="text-sm leading-relaxed text-muted">{p.status === "private" ? "No public link yet — the screenshot shows my build." : "Archived — the site has since been redesigned or taken offline. The screenshot shows my version."}</p>
             )}
           </div>
           <ul className="flex flex-wrap gap-2 md:col-span-4" aria-label="Stack">

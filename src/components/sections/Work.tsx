@@ -131,7 +131,7 @@ export default function Work() {
               </div>
               <div className="mt-5 flex items-start justify-between gap-4">
                 <h3 className="text-xl font-semibold tracking-tight">{p.client}</h3>
-                <span className="mt-1.5 shrink-0 text-xs text-muted">{liveUrl(p) ? hostOf(p.url) : "Archived"}</span>
+                <span className="mt-1.5 shrink-0 text-xs text-muted">{liveUrl(p) ? hostOf(p.url) : p.status === "private" ? "Not public" : "Archived"}</span>
               </div>
               <p className="mt-1 text-sm font-medium text-fg/80">{p.title}</p>
               <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-muted">{p.description}</p>
