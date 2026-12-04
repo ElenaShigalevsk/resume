@@ -21,6 +21,8 @@ export async function generateMetadata({ params }: PageProps<"/work/[slug]">): P
     title: p.client,
     description,
     alternates: { canonical: `/work/${p.slug}` },
+    // Project pages stay out of search results; links on them are still followed.
+    robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
     openGraph: { title: p.client, description, images: [{ url: `/work/${p.slug}.webp`, width: p.media.cover.w, height: p.media.cover.h }] },
   };
 }
